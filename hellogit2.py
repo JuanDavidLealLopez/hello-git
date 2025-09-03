@@ -1,1 +1,1 @@
-prin("este es mi segundo fichero")
+print("este es mi segundo fichero")
